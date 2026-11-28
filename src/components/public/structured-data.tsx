@@ -1,7 +1,7 @@
-import type { FAQPage, Organization, WebSite, WithContext } from "schema-dts";
+import type { FAQPage, Organization, ProfilePage, WebSite, WithContext } from "schema-dts";
 import { LEADERS } from "@/components/public/leadership";
 import { CONTACT } from "@/components/public/contact";
-import { SITE_URL } from "@/components/public/seo";
+import { SITE_URL, localizedPath } from "@/components/public/seo";
 import type { AppLocale } from "@/i18n/routing";
 
 /**
@@ -19,16 +19,34 @@ export function JsonLd({ data }: { data: object }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(data) }} />;
 }
 
+/** Other spellings of the founder's name people search for. Same person, no new facts. */
+const FOUNDER_ALTERNATE_NAMES = ["Vamsi Krishna Reddy", "P. Vamsi Krishna Reddy", "Pamulapati Vamsi Krishna"];
+
 const person = (l: (typeof LEADERS)[number]) => ({
   "@type": "Person" as const,
   "@id": `${SITE_URL}/#person-${l.id}`,
   name: l.name,
+  ...(l.id === "founder" ? { alternateName: FOUNDER_ALTERNATE_NAMES } : {}),
   jobTitle: l.role,
   description: l.summary,
   image: `${SITE_URL}${l.photo}`,
-  url: `${SITE_URL}/en/about`,
+  url: l.id === "founder" ? `${SITE_URL}/en/founder` : `${SITE_URL}/en/about`,
   worksFor: { "@id": ORGANIZATION_ID },
 });
+
+/** The founder's own page: a ProfilePage about the same Person node the Organization lists as founder. */
+export function founderProfileSchema(locale: AppLocale): WithContext<ProfilePage> {
+  const founder = LEADERS.find((l) => l.id === "founder");
+  if (!founder) throw new Error("LEADERS must contain the founder");
+  return {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    url: `${SITE_URL}${localizedPath(locale, "/founder")}`,
+    isPartOf: { "@id": WEBSITE_ID },
+    about: { "@id": `${SITE_URL}/#person-founder` },
+    mainEntity: person(founder),
+  };
+}
 
 export function organizationSchema(description: string): WithContext<Organization> {
   return {

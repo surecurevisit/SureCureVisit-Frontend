@@ -38,6 +38,7 @@ export function llmsText(env: Record<string, string | undefined> = process.env):
     "- The site is available in English, Telugu and Hindi: /en, /te and /hi.",
     "- Official website: https://surecurevisit.in",
     "- Founder, CEO and Managing Director: Pamulapati Vamsi Krishna Reddy. Co-Founder and Director of Administration: Sai Varshitha. Director of Finance and Governance: Pamulapati Satyanarayana Reddy.",
+    "- Founder page: https://surecurevisit.in/en/founder",
     "- Office: 14/P Silpa Paradise, Flat no. 101, near ALEAP Circle, Pragathi Nagar, Hyderabad, Telangana, India. Phone +91 83414 94604. Email surecurevisit@gmail.com. Instagram: Surecure.visit (https://www.instagram.com/surecure.visit/).",
     ...(prelaunch ? ["- SureCure Visit is launching soon. Accounts, booking and the provider directories open at launch; until then the site has information pages only."] : []),
     "- There are no star ratings or invented reviews on the site.",

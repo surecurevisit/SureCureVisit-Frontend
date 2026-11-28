@@ -17,6 +17,10 @@
       "title": "हमारे बारे में: संस्थापक और निदेशक",
       "description": "संस्थापक Pamulapati Vamsi Krishna Reddy, सह-संस्थापक Sai Varshitha और निदेशक Pamulapati Satyanarayana Reddy के बारे में जानें। SureCure Visit हैदराबाद में घर पर स्वास्थ्य सेवाओं का मंच है।"
     },
+    "founder": {
+      "title": "Pamulapati Vamsi Krishna Reddy, संस्थापक और CEO",
+      "description": "Pamulapati Vamsi Krishna Reddy SureCure Visit के संस्थापक, CEO और मैनेजिंग डायरेक्टर हैं। हैदराबाद के होम हेल्थकेयर प्लेटफ़ॉर्म के संस्थापक से मिलें।"
+    },
     "ourStory": {
       "title": "हमारी कहानी",
       "description": "SureCure Visit क्यों है: सत्यापित देखभाल को लोगों के घर तक लाना।"
@@ -282,6 +286,24 @@
     "englishNote": "ये पत्र नेतृत्व के अपने शब्दों में, अंग्रेज़ी में हैं।",
     "portraitAlt": "{name} का चित्र",
     "promiseTitle": "हमारा साझा वादा"
+  },
+  "founder": {
+    "title": "Pamulapati Vamsi Krishna Reddy, SureCure Visit के संस्थापक",
+    "lead": "SureCure Visit Healthcare (surecurevisit.in) के संस्थापक, CEO और मैनेजिंग डायरेक्टर।",
+    "whoTitle": "Pamulapati Vamsi Krishna Reddy कौन हैं?",
+    "whoBody": "Pamulapati Vamsi Krishna Reddy SureCure Visit (जिसे SureCureVisit या Sure Cure Visit भी लिखा जाता है) के संस्थापक हैं। वे हैदराबाद, तेलंगाना, भारत के होम हेल्थकेयर प्लेटफ़ॉर्म SureCure Visit Healthcare (surecurevisit.in) के संस्थापक, CEO और मैनेजिंग डायरेक्टर हैं।",
+    "beliefTitle": "उन्होंने SureCure Visit की स्थापना क्यों की",
+    "beliefBody": "उन्होंने इस विश्वास के साथ SureCure Visit की स्थापना की कि देखभाल मरीज़ तक पहुँचे, मरीज़ को देखभाल तक न जाना पड़े। यह प्लेटफ़ॉर्म डॉक्टर, लैब सैंपल कलेक्शन, केयरटेकर और आपातकालीन मार्गदर्शन को दरवाज़े तक पहुँचाने के लिए बनाया जा रहा है।",
+    "teamTitle": "उनके साथ SureCure Visit का नेतृत्व कौन करता है",
+    "teamBody": "Sai Varshitha सह-संस्थापक और निदेशक (प्रशासन) हैं। Pamulapati Satyanarayana Reddy निदेशक (वित्त और गवर्नेंस) हैं।",
+    "faqTitle": "त्वरित उत्तर",
+    "q1": "SureCure Visit के संस्थापक कौन हैं?",
+    "a1": "Pamulapati Vamsi Krishna Reddy SureCure Visit के संस्थापक, CEO और मैनेजिंग डायरेक्टर हैं।",
+    "q2": "SureCure Visit की सह-संस्थापक कौन हैं?",
+    "a2": "Sai Varshitha SureCure Visit की सह-संस्थापक और निदेशक (प्रशासन) हैं।",
+    "q3": "SureCure Visit कहाँ स्थित है?",
+    "a3": "SureCure Visit Healthcare हैदराबाद, तेलंगाना में स्थित है। वेबसाइट surecurevisit.in है।",
+    "readLetter": "उनका पत्र पढ़ें"
   },
   "storiesPage": {
     "title": "कहानियाँ",

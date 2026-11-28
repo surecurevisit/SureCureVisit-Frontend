@@ -1,6 +1,7 @@
 import { Check, X } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { LeaderName } from "@/components/public/leader-name";
 import { ArrowLink, Container, PublicPageIntro } from "@/components/public/layout";
 import { LEADERS } from "@/components/public/leadership";
 import { publicPageMetadata } from "@/components/public/metadata";
@@ -76,7 +77,7 @@ export default function AboutPage() {
                     className="aspect-[4/5] w-full rounded-lg border border-border bg-mist object-cover object-top"
                   />
                   <div lang="en">
-                    <p className="font-display text-lg leading-tight font-medium text-ink">{leader.name}</p>
+                    <p className="font-display text-lg leading-tight font-medium text-ink"><LeaderName leader={leader} /></p>
                     <p className="mt-1 text-base text-muted">{leader.role}</p>
                   </div>
                 </li>

@@ -18,6 +18,7 @@ export const PRELAUNCH_OPEN_PAGES = [
   "/",
   "/about",
   "/our-story",
+  "/founder",
   "/how-it-works",
   "/faq",
   "/contact",

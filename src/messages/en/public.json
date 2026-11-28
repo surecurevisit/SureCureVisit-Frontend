@@ -17,6 +17,10 @@
       "title": "About us: founder, co-founder and director",
       "description": "Meet the founder, Pamulapati Vamsi Krishna Reddy, and co-founder, Sai Varshitha, with director Pamulapati Satyanarayana Reddy. SureCure Visit (Sure Cure Visit) is a Hyderabad home healthcare platform."
     },
+    "founder": {
+      "title": "Pamulapati Vamsi Krishna Reddy, founder and CEO",
+      "description": "Pamulapati Vamsi Krishna Reddy is the founder, CEO and Managing Director of SureCure Visit, a Hyderabad home healthcare platform. Meet the founder."
+    },
     "ourStory": {
       "title": "Our story",
       "description": "Why SureCure Visit exists, and the founder, co-founder and director behind it: Pamulapati Vamsi Krishna Reddy, Sai Varshitha and Pamulapati Satyanarayana Reddy."
@@ -282,6 +286,24 @@
     "englishNote": "These letters are in the leaders’ own words, in English.",
     "portraitAlt": "Portrait of {name}",
     "promiseTitle": "Our shared promise"
+  },
+  "founder": {
+    "title": "Pamulapati Vamsi Krishna Reddy, founder of SureCure Visit",
+    "lead": "Founder, CEO and Managing Director of SureCure Visit Healthcare (surecurevisit.in).",
+    "whoTitle": "Who is Pamulapati Vamsi Krishna Reddy?",
+    "whoBody": "Pamulapati Vamsi Krishna Reddy is the founder of SureCure Visit, also written SureCureVisit or Sure Cure Visit. He is the Founder, CEO and Managing Director of SureCure Visit Healthcare, a home healthcare platform in Hyderabad, Telangana, India, at surecurevisit.in.",
+    "beliefTitle": "Why he founded SureCure Visit",
+    "beliefBody": "He founded SureCure Visit on the belief that care should travel to the patient, not the patient to care. The platform is being built to bring doctors, lab sample collection, caretakers and emergency guidance to the doorstep.",
+    "teamTitle": "Who leads SureCure Visit with him",
+    "teamBody": "Sai Varshitha is the co-founder and Director of Administration. Pamulapati Satyanarayana Reddy is the Director of Finance and Governance.",
+    "faqTitle": "Quick answers",
+    "q1": "Who is the founder of SureCure Visit?",
+    "a1": "Pamulapati Vamsi Krishna Reddy is the founder, CEO and Managing Director of SureCure Visit.",
+    "q2": "Who is the co-founder of SureCure Visit?",
+    "a2": "Sai Varshitha is the co-founder and Director of Administration of SureCure Visit.",
+    "q3": "Where is SureCure Visit based?",
+    "a3": "SureCure Visit Healthcare is based in Hyderabad, Telangana, India. Its website is surecurevisit.in.",
+    "readLetter": "Read his letter"
   },
   "storiesPage": {
     "title": "Stories",

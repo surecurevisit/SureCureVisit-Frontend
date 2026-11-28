@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { LeaderName } from "./leader-name";
 import type { Leader } from "./leadership";
 
 /**
@@ -22,7 +23,7 @@ export function LeaderLetter({ leader }: { leader: Leader }) {
             className="aspect-[4/5] w-full max-w-sm rounded-lg border border-border bg-mist object-cover object-top"
           />
           <p className="mt-4 font-display text-2xl leading-tight font-medium text-ink" lang="en">
-            {leader.name}
+            <LeaderName leader={leader} />
           </p>
           <p className="mt-1 font-semibold text-forest" lang="en">
             {leader.role}

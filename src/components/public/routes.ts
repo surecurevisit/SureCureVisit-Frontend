@@ -21,6 +21,7 @@ export const PUBLIC_PAGES = [
   "/",
   "/about",
   "/our-story",
+  "/founder",
   "/stories",
   "/how-it-works",
   "/faq",

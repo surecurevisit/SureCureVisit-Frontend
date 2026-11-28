@@ -17,6 +17,10 @@
       "title": "మా గురించి: వ్యవస్థాపకులు మరియు డైరెక్టర్",
       "description": "వ్యవస్థాపకుడు Pamulapati Vamsi Krishna Reddy, సహ వ్యవస్థాపకురాలు Sai Varshitha మరియు డైరెక్టర్ Pamulapati Satyanarayana Reddy గురించి తెలుసుకోండి. SureCure Visit హైదరాబాద్‌లో ఇంటి వద్ద ఆరోగ్య సేవల వేదిక."
     },
+    "founder": {
+      "title": "Pamulapati Vamsi Krishna Reddy, వ్యవస్థాపకులు మరియు CEO",
+      "description": "Pamulapati Vamsi Krishna Reddy SureCure Visit వ్యవస్థాపకులు, CEO మరియు మేనేజింగ్ డైరెక్టర్. హైదరాబాద్‌లోని హోమ్ హెల్త్‌కేర్ ప్లాట్‌ఫామ్ వ్యవస్థాపకులను కలవండి."
+    },
     "ourStory": {
       "title": "మా కథ",
       "description": "SureCure Visit ఎందుకు ఉంది: ధృవీకరించిన సంరక్షణను ప్రజల ఇంటికే తీసుకురావడం."
@@ -282,6 +286,24 @@
     "englishNote": "ఈ లేఖలు నాయకుల స్వంత మాటల్లో, ఆంగ్లంలో ఉన్నాయి.",
     "portraitAlt": "{name} చిత్రం",
     "promiseTitle": "మా ఉమ్మడి వాగ్దానం"
+  },
+  "founder": {
+    "title": "Pamulapati Vamsi Krishna Reddy, SureCure Visit వ్యవస్థాపకులు",
+    "lead": "SureCure Visit Healthcare (surecurevisit.in) వ్యవస్థాపకులు, CEO మరియు మేనేజింగ్ డైరెక్టర్.",
+    "whoTitle": "Pamulapati Vamsi Krishna Reddy ఎవరు?",
+    "whoBody": "Pamulapati Vamsi Krishna Reddy SureCure Visit (SureCureVisit లేదా Sure Cure Visit అని కూడా రాస్తారు) వ్యవస్థాపకులు. ఆయన భారతదేశంలోని తెలంగాణ రాష్ట్రం, హైదరాబాద్‌లో ఉన్న హోమ్ హెల్త్‌కేర్ ప్లాట్‌ఫామ్ SureCure Visit Healthcare (surecurevisit.in) వ్యవస్థాపకులు, CEO మరియు మేనేజింగ్ డైరెక్టర్.",
+    "beliefTitle": "ఆయన SureCure Visit ను ఎందుకు స్థాపించారు",
+    "beliefBody": "రోగి సంరక్షణ వద్దకు వెళ్లడం కాదు, సంరక్షణే రోగి వద్దకు రావాలి అనే నమ్మకంతో ఆయన SureCure Visit ను స్థాపించారు. వైద్యులు, ల్యాబ్ నమూనా సేకరణ, సంరక్షకులు మరియు అత్యవసర మార్గదర్శకత్వాన్ని ఇంటి వద్దకే తీసుకురావడానికి ఈ ప్లాట్‌ఫామ్ నిర్మిస్తున్నారు.",
+    "teamTitle": "ఆయనతో కలిసి SureCure Visit ను ఎవరు నడిపిస్తున్నారు",
+    "teamBody": "Sai Varshitha సహ-వ్యవస్థాపకురాలు మరియు డైరెక్టర్ ఆఫ్ అడ్మినిస్ట్రేషన్. Pamulapati Satyanarayana Reddy డైరెక్టర్ ఆఫ్ ఫైనాన్స్ అండ్ గవర్నెన్స్.",
+    "faqTitle": "త్వరిత సమాధానాలు",
+    "q1": "SureCure Visit వ్యవస్థాపకులు ఎవరు?",
+    "a1": "Pamulapati Vamsi Krishna Reddy SureCure Visit వ్యవస్థాపకులు, CEO మరియు మేనేజింగ్ డైరెక్టర్.",
+    "q2": "SureCure Visit సహ-వ్యవస్థాపకులు ఎవరు?",
+    "a2": "Sai Varshitha SureCure Visit సహ-వ్యవస్థాపకురాలు మరియు డైరెక్టర్ ఆఫ్ అడ్మినిస్ట్రేషన్.",
+    "q3": "SureCure Visit ఎక్కడ ఉంది?",
+    "a3": "SureCure Visit Healthcare తెలంగాణలోని హైదరాబాద్‌లో ఉంది. వెబ్‌సైట్ surecurevisit.in.",
+    "readLetter": "ఆయన లేఖను చదవండి"
   },
   "storiesPage": {
     "title": "కథనాలు",
