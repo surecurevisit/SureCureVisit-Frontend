@@ -1,3 +1,5 @@
+import { isPrelaunch } from "@/lib/launch-mode";
+import { PrelaunchHome } from "@/components/public/prelaunch-experience";
 import { ArrowRight, Check, Minus, Phone } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -33,6 +35,10 @@ const TRUST_CHECKS = ["identity", "registration", "coverage", "pricing"] as cons
 const TRUST_LIMITS = ["ratings", "outcomes", "instant"] as const;
 
 export default async function LandingPage() {
+  if (isPrelaunch()) {
+    const locale = (await getLocale()) as AppLocale;
+    return <PrelaunchHome locale={locale} />;
+  }
   const t = await getTranslations("public.landing");
   const locale = await getLocale();
   const stories = await getPublishedStories(locale);
