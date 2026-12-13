@@ -77,3 +77,22 @@ test("the holding page itself is noindex", async ({ page }) => {
   await page.goto("/en/login");
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
 });
+
+test("new prelaunch homepage is focused, localized and has no fake booking controls", async ({ page }) => {
+  for (const [locale, heading] of [
+    ["en", "Healthcare. Closer to home."],
+    ["te", "ఆరోగ్య సేవలు. మీ ఇంటికి మరింత చేరువగా."],
+    ["hi", "स्वास्थ्य सेवाएं. आपके घर के और करीब."],
+  ] as const) {
+    await page.goto(`/${locale}`);
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(heading.split(" ")[0]);
+    await expect(page.getByRole("main").getByRole("link", { name: /Explore|తెలుసుకోండి|देखें/i })).toHaveCount(1);
+    await expect(page.getByRole("main").getByRole("textbox")).toHaveCount(0);
+    await expect(page.getByRole("main").getByText(/No online bookings|ఆన్‌లైన్ బుకింగ్‌లు|ऑनलाइन बुकिंग/)).toHaveCount(0);
+  }
+  await page.goto("/en");
+  await expect(page.getByRole("main").getByText("Can I book a service today?")).toBeVisible();
+  await page.getByText("Can I book a service today?").click();
+  await expect(page.getByText("Not yet. Account registration")).toBeVisible();
+  await expect(page.getByRole("link", { name: /Ask about our launch/ })).toHaveAttribute("href", /contact/);
+});
